@@ -1,4 +1,4 @@
-# **Group Members **
+# Group Members
 * Aditi Bhate
 * Karthikeyan Vijayaraj
 * Arnav Saraf
