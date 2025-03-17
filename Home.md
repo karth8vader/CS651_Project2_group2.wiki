@@ -28,8 +28,8 @@ Deployment: Google Cloud Run or GAE (Google App Engine) - Scalable cloud hosting
 1.     User logs in and connects their Pinterest account.
 2.     Retrieve images from the connected account.
 3.     Google Vision API identifies person's face in the image.
+4.     Blur the person's face and give the image to google gemini.
 5.     Google Gemini API suggests meal recipes.
 6.     Find and recommend healthy restaurants near user location.
 7.     Display recommendations in an interactive dashboard.
 8.     Data is stored in Firestore, allowing users to retrieve and compare past searches.
-
