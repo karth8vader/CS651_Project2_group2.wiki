@@ -1,3 +1,8 @@
+Group Members 
+Aditi Bhate
+Karthikeyan Vijayaraj
+Arnav Saraf
+
 1. **Project Title**:
 PicPlate (AI-Powered Recipe Suggestions)
 
