@@ -39,4 +39,4 @@ User Features:
 7) Display recommendations in an interactive dashboard.
 8) Data is stored in Firestore, allowing users to retrieve and compare past searches.
 
-[Flowchart](https://github.com/karth8vader/CS651_Project2_group2/blob/main/proposal/Flowchart.pdf)
+![Flowchart](https://github.com/karth8vader/CS651_Project2_group2/blob/main/proposal/Flowchart.png)
