@@ -4,7 +4,7 @@
 * Arnav Saraf
 
 ## 1. **Project Title**:
-PicPlate (AI-Powered Recipe Suggestions)
+PicPlate (AI-Powered Recipe Recommender)
 
 ## 2. **Objective**:
 This project aims to create a Single Page Application (SPA) that allows users to upload any images from Pinterest Photos, use the Google Vision API to identify the photo and blur the faces of the person, and leverage the Google Gemini API to suggest healthy recipes. The application will also enable users to have a suggestions of some healthy restaurant near their location.
