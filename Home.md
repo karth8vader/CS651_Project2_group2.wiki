@@ -43,4 +43,3 @@ User Features:
 
 ![Flowchart](https://github.com/karth8vader/CS651_Project2_group2/blob/main/proposal/Flowchart.png)
 
-![Interface Mockup](https://res.cloudinary.com/dkywed6i2/image/upload/v1742454064/Blank_diagram_2_gitj7u.png)
