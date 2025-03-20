@@ -4,39 +4,41 @@
 * Arnav Saraf
 
 ## 1. **Project Title**:
-PicPlate (AI-Powered Recipe Recommender)
+PicPlate - AI-Powered Mood-Based Recipe & Restaurant Recommender
 
 ## 2. **Objective**:
-This project aims to create a Single Page Application (SPA) that allows users to upload any images from Pinterest Photos, use the Google Vision API to identify the photo and blur the faces of the person, and leverage the Google Gemini API to suggest healthy recipes. The application will also enable users to have a suggestions of some healthy restaurant near their location.
+This project aims to create a Single Page Application (SPA) that allows users to upload images from Pinterest. The application will use the Google Vision API to identify faces, emotions, and dominant colors in the image, blur faces for privacy, and leverage the Google Gemini API to suggest mood-based healthy recipes and recommend nearby healthy restaurants.
 
 ## 3. **Features**:
 User Features:
 * **User Authentication**: Login via Google or email authentication.
-* **Image Upload**: Users can upload images from their device or import from Pinterest Photos.
+* **Image Upload**: Users can upload images from their Pinterest Account.
 * **Image Recognition (Google Vision API)**:
-    * Detects person's face in the image.
-* We will blur all the faces detected in the image
+    * Detects faces, emotions (joy, sorrow, anger, etc.), and dominant colors in the image.
+    * Blurs detected faces for privacy.
 * **Analysis (Google Gemini API)**:
-    * Suggests healthy meal recipes based on environment of the photo.
-    *  Recommends nearby healthy restaurants based on user location.
+    * Suggests healthy meal recipes based on the identified emotions or colors and user location.
+    * Recommends nearby healthy restaurants based on user location.
     * Generate the image of a food it suggests.
 
 ## 4. **System Architecture**:
 * **Frontend**: React.js (SPA) - Ensures a seamless, interactive user experience. 
 * **Backend**: Node.js with Express - Handles API requests and processes data. 
-* **Database**: Google Firestore - Stores user search logs. 
-* **Deployment**: Google Cloud Run or GAE (Google App Engine) - Scalable cloud hosting. APIs Used:
-* **Google Vision API**: Identifies person's face from uploaded images.
-* **Google Gemini API**: Provides a meal suggestion and restaurants nearby.
+* **Database**: Google Firestore - Stores user search logs, including image analysis results, Gemini recommendations, and user preferences.
+* **Deployment**: Google Cloud Run or GAE (Google App Engine) - Scalable cloud hosting. 
+* **APIs Used**:
+  * **Google Vision API**: Identifies faces, emotions, and colors from uploaded images.
+  * **Google Gemini API**: rovides mood-based recipe suggestions and restaurant recommendations.
 
 ## 5. **Workflows**:
 1) User logs in and connects their Pinterest account.
 2) Retrieve images from the connected account.
-3) Google Vision API identifies person's face in the image.
-4) Blur the person's face and give the image to google gemini.
-5) Google Gemini API suggests meal recipes.
-6) Find and recommend healthy restaurants near user location.
-7) Display recommendations in an interactive dashboard.
-8) Data is stored in Firestore, allowing users to retrieve and compare past searches.
+3) Google Vision API identifies faces, emotions, and dominant colors in the image.
+4) Blurs detected faces.
+5) Pass the blurred image, emotion/color data, and user location to Google Gemini API.
+6) Google Gemini API suggests mood-based meal recipes and restaurant recommendations.
+7) Google Gemini generates the image of the food it suggests.
+8) Store the image analysis results, Gemini recommendations, and user location in Firestore.
+9) Display recommendations in an interactive dashboard, including past search history.
 
 ![Flowchart](https://github.com/karth8vader/CS651_Project2_group2/blob/main/proposal/Flowchart.png)
