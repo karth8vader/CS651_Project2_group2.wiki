@@ -24,8 +24,8 @@ User Features:
 ## 4. **System Architecture**:
 * **Frontend**: React.js (SPA) - Ensures a seamless, interactive user experience. 
 * **Backend**: Node.js with Express - Handles API requests and processes data. 
-* **Database**: Google Firestore - Stores user food logs, calorie data, and fitness goals. 
-* ** Deployment**: Google Cloud Run or GAE (Google App Engine) - Scalable cloud hosting. APIs Used:
+* **Database**: Google Firestore - Stores user search logs. 
+* **Deployment**: Google Cloud Run or GAE (Google App Engine) - Scalable cloud hosting. APIs Used:
 * **Google Vision API**: Identifies person's face from uploaded images.
 * **Google Gemini API**: Provides a meal suggestion and restaurants nearby.
 
