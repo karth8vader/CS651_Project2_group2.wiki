@@ -7,12 +7,12 @@
 PicPlate - AI-Powered Mood-Based Recipe & Restaurant Recommender
 
 ## 2. **Objective**:
-This project aims to create a Single Page Application (SPA) that allows users to upload images from Pinterest. The application will use the Google Vision API to identify faces, emotions, and dominant colors in the image, blur faces for privacy, and leverage the Google Gemini API to suggest mood-based healthy recipes and recommend nearby healthy restaurants.
+This project aims to create a Single Page Application (SPA) that allows users to upload images from Google Photos. The application will use the Google Vision API to identify faces, emotions, and dominant colors in the image, blur faces for privacy, and leverage the Google Gemini API to suggest mood-based healthy recipes and recommend nearby healthy restaurants.
 
 ## 3. **Features**:
 User Features:
-* **User Authentication**: Login via Google or email authentication.
-* **Image Upload**: Users can upload images from their Pinterest Account.
+* **User Authentication**: Login via Google Photos.
+* **Image Upload**: Users can upload images from their Google Photos Account.
 * **Image Recognition (Google Vision API)**:
     * Detects faces, emotions (joy, sorrow, anger, etc.), and dominant colors in the image.
     * Blurs detected faces for privacy.
@@ -31,11 +31,11 @@ User Features:
   * **Google Gemini API**: rovides mood-based recipe suggestions and restaurant recommendations.
 
 ## 5. **Workflows**:
-1) User logs in and connects their Pinterest account.
+1) User logs in and connects their Google account.
 2) Retrieve images from the connected account.
 3) Google Vision API identifies faces, emotions, and dominant colors in the image.
-4) Blurs detected faces.
-5) Pass the blurred image, emotion/color data, and user location to Google Gemini API.
+4) Adds a black box over detected faces.
+5) Pass the image, emotion/color data, and user location to Google Gemini API.
 6) Google Gemini API suggests mood-based meal recipes and restaurant recommendations.
 7) Google Gemini generates the image of the food it suggests.
 8) Store the image analysis results, Gemini recommendations, and user location in Firestore.
