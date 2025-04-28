@@ -33,3 +33,5 @@ const db = admin.firestore();
 // Example: Use Cloud Storage
 const bucket = admin.storage().bucket();
 ```
+c. Data Structure
+* Collection: ```userRecommendations```
