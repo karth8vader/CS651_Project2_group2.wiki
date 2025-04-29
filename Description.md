@@ -46,10 +46,9 @@ The application blends artificial intelligence, image recognition, cloud databas
 This project lays a strong foundation for future enhancements that could extend the platform's capabilities, making PicPlate a real-world, scalable, and commercial product.
 
 ### Major code file Changes and it's functions
-<html><head></head><body>
-File | Purpose
--- | --
-app.js | Main Express app server. Sets up routes (/api/photos, /api/vision, /api/gemini, /api/history, /api/auth). 
+| File | Purpose |
+|:--------|:--------|
+| app.js | Main Express app server. Sets up routes (/api/photos, /api/vision, /api/gemini, /api/history, /api/auth). |
 bin/www | Entry point to run the backend server. Handles listening on a port (3001) and error handling.
 firebase.js | Initializes Firebase Admin SDK using the service account. Connects to Google Firestore for storing user history.
 routes/auth.js | Handles Google OAuth login. Saves basic user profile info (name, email) into Firestore.
