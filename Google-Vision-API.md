@@ -9,5 +9,85 @@ These Vision results are used to generate:
 
 ## Google API Console Setup
 1. Create/Use a Google Cloud Project
-1.    - Go to [Google Console](https://console.cloud.google.com/welcome?organizationId=563623475875)
-1.    - Use your existing project (e.g., PicPlate) or create a new one.
+    - Go to [Google Console](https://console.cloud.google.com/welcome?organizationId=563623475875)
+    - Use your existing project (e.g., PicPlate) or create a new one.
+2. Enable Vision API
+    - Navigate to APIs & Services > Library.
+    - Enable Cloud Vision API.
+3.Service Account Key
+    - Go to APIs & Services > Credentials.
+    - Create Service Account Key (JSON).
+    - Assign it roles/owner or roles/visionai.user.
+    - Save the downloaded vision-key.json securely.
+This service account is used on the backend to authenticate Vision requests.
+
+## How App Connects to Vision API
+In PicPlate:
+   - Vision API is used from the Node.js backend.
+   - Using Google's Node.js SDK @google-cloud/vision.
+
+```bash
+npm install @google-cloud/vision
+```
+Add code Screenshot 
+
+```
+const vision = require('@google-cloud/vision');
+const client = new vision.ImageAnnotatorClient({
+  keyFilename: path.join(__dirname, '../vision-key.json')
+});
+
+router.post('/', async (req, res) => {
+  const { imageUrl, accessToken } = req.body;
+
+  const [faceResult] = await client.faceDetection(imageUrl);
+  const [labelResult] = await client.labelDetection(imageUrl);
+  const [imagePropsResult] = await client.imageProperties(imageUrl);
+
+  // Process Vision results and send back
+});
+```
+The backend sends the imageUrl to Vision API to extract faces, labels, and color properties.
+
+Face Detection Result
+```
+{
+  "faceAnnotations": [
+    {
+      "joyLikelihood": "VERY_LIKELY",
+      "sorrowLikelihood": "VERY_UNLIKELY",
+      "angerLikelihood": "VERY_UNLIKELY",
+      "boundingPoly": { ... }
+    }
+  ]
+}
+```
+
+Label Detection Result:
+
+```
+{
+  "labelAnnotations": [
+    { "description": "Food", "score": 0.98 },
+    { "description": "Dessert", "score": 0.87 }
+  ]
+}
+```
+
+Color Detection Result:
+
+```
+{
+  "imagePropertiesAnnotation": {
+    "dominantColors": {
+      "colors": [
+        { "color": { "red": 255, "green": 200, "blue": 150 }, "score": 0.45 },
+        ...
+      ]
+    }
+  }
+}
+```
+This processed data is stored temporarily in React state and used immediately for:
+* Sending prompts to Gemini AI for recipe generation.
+* Sending prompts to Gemini AI for restaurant suggestion.
