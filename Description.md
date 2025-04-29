@@ -67,3 +67,5 @@ Frontend
 | src/components/Navbar.js | Reusable navigation bar at top of Login and Profile pages. |
 | src/assets/images/ | Folder with background floating food images and Google Photos icon. Used for animations and UI design. |
 
+## App Deployed URL
+[PicPlate](https://picplate-login-app.wl.r.appspot.com/)
