@@ -35,3 +35,32 @@ const bucket = admin.storage().bucket();
 ```
 c. Data Structure
 * Collection: ```userRecommendations```
+* Document ID: Auto-generated
+* Fields:
+> * email: ```string```
+> * picture: ```string```(Image URL)
+
+## Part 2:Here's how the data for PicPlate is stored:
+1.Users Document
+
+![Screenshot 2025-04-28 at 4 45 24 PM](https://github.com/user-attachments/assets/96c6ac80-ca3c-45f1-a578-a44051f1f64a)
+
+
+2.History Document (subcollection to particular user)
+
+![Screenshot 2025-04-28 at 4 46 52 PM](https://github.com/user-attachments/assets/68f17f68-a8d2-4e79-b380-2a91f46d70d8)
+
+![Screenshot 2025-04-28 at 4 51 09 PM](https://github.com/user-attachments/assets/ab02b871-4498-4611-84d9-83b9097ec5b7)
+
+
+3.* Database before saving any new user login and picture history
+
+![Screenshot 2025-04-28 at 4 55 27 PM](https://github.com/user-attachments/assets/6b9c21be-ea38-4f6b-bd56-82e4eb827e07)
+
+* Database after saving new user and picture analysis
+
+![Screenshot 2025-04-28 at 4 56 08 PM](https://github.com/user-attachments/assets/83fc83cf-ad24-48d5-a05b-2cb2de783290)
+
+![Screenshot 2025-04-28 at 4 58 21 PM](https://github.com/user-attachments/assets/b8c531b1-8dd8-4962-a4b3-d49e98c3cb33)
+
+Add Code Snippets of Database
