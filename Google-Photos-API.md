@@ -40,7 +40,7 @@ In PicPlate, connection is implemented using:
 npm install @react-oauth/google
 ```
 
-add code screenshot
+<img width="788" alt="Screenshot 2025-04-29 at 12 21 37 AM" src="https://github.com/user-attachments/assets/82dda88f-e214-419d-8220-944a7ff39a66" />
 
 Inside frontend/src/pages/Login.js, Google Login is initialized:
 
@@ -99,3 +99,5 @@ Example of API Response (Google Photos)
   ]
 }
 ```
+
+<img width="710" alt="Screenshot 2025-04-29 at 12 21 09 AM" src="https://github.com/user-attachments/assets/2c6ddd48-d13b-4c11-85ab-cc98dd682a4e" />
