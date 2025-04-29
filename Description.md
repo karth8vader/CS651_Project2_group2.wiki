@@ -46,15 +46,24 @@ The application blends artificial intelligence, image recognition, cloud databas
 This project lays a strong foundation for future enhancements that could extend the platform's capabilities, making PicPlate a real-world, scalable, and commercial product.
 
 ### Major code file Changes and it's functions
+Backend
 | File | Purpose |
 |:--------|:--------|
 | app.js | Main Express app server. Sets up routes (/api/photos, /api/vision, /api/gemini, /api/history, /api/auth). |
-bin/www | Entry point to run the backend server. Handles listening on a port (3001) and error handling.
-firebase.js | Initializes Firebase Admin SDK using the service account. Connects to Google Firestore for storing user history.
-routes/auth.js | Handles Google OAuth login. Saves basic user profile info (name, email) into Firestore.
-routes/photos.js | Connects to the Google Photos API using user's access token. Fetches the user's first 20 photos.
-routes/vision.js | Sends selected photos to Google Vision API for label detection, emotion detection, and color detection. Returns analyzed image data to frontend.
-routes/gemini.js | Connects to Google Vertex AI (Gemini models). - /generate-recipe: Creates a mood-based recipe. - /generate-restaurants: Suggests restaurants based on dish and location.
-routes/history.js | Handles user history. Allows saving a search (photo + recipe + restaurant suggestions) into Firestore. Also allows fetching and deleting history entries.
+| bin/www | Entry point to run the backend server. Handles listening on a port (3001) and error handling. |
+| firebase.js | Initializes Firebase Admin SDK using the service account. Connects to Google Firestore for storing user history. |
+| routes/auth.js | Handles Google OAuth login. Saves basic user profile info (name, email) into Firestore. |
+| routes/photos.js | Connects to the Google Photos API using user's access token. Fetches the user's first 20 photos. |
+| routes/vision.js | Sends selected photos to Google Vision API for label detection, emotion detection, and color detection. Returns analyzed image data to frontend. |
+| routes/gemini.js | Connects to Google Vertex AI (Gemini models). - /generate-recipe: Creates a mood-based recipe. - /generate-restaurants: Suggests restaurants based on dish and location. |
+| routes/history.js | Handles user history. Allows saving a search (photo + recipe + restaurant suggestions) into Firestore. Also allows fetching and deleting history entries. |
 
-</body></html>
+Frontend
+| File | Purpose
+|:--------|:--------|
+| src/pages/Home.js | Home page. Give the basic description of app and features used for this app.|
+| src/pages/Login.js | Login page. Lets users sign in using Google Photos OAuth. After login, redirects to Profile page. Handles background animation using GSAP.|
+| src/pages/Profile.js | Main user page after login. Displays: 1) User's Google Photos 2) Analyze selected photo 3) Generate recipe and restaurants 4) Save or delete history. Includes modals, tabs, and UI state handling. |
+| src/components/Navbar.js | Reusable navigation bar at top of Login and Profile pages. |
+| src/assets/images/ | Folder with background floating food images and Google Photos icon. Used for animations and UI design. |
+
