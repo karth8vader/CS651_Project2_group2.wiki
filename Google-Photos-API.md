@@ -9,7 +9,7 @@ To connect Google Photos API with the PicPlate application, the following steps 
 2.Enable Required APIs
 > * Navigate to APIs & Services > Library.
 > * Enable the following APIs:
->       - Google Photos Library API, OAuth 2.0 API (built-in),People API (optional, if you want more profile info)
+> - Google Photos Library API, OAuth 2.0 API (built-in),People API (optional, if you want more profile info)
 
 3.Configure OAuth Consent Screen
 > * Go to APIs & Services > OAuth consent screen.
