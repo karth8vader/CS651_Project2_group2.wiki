@@ -29,7 +29,8 @@ In PicPlate:
 ```bash
 npm install @google-cloud/vision
 ```
-Add code Screenshot 
+<img width="666" alt="Screenshot 2025-04-29 at 12 25 22 AM" src="https://github.com/user-attachments/assets/fdfc29a9-31fc-451e-8c50-8104ed6352e4" />
+
 
 ```
 const vision = require('@google-cloud/vision');
@@ -97,3 +98,6 @@ This processed data is stored temporarily in React state and used immediately fo
 * Detecting faces for censoring 
 * Sending prompts to Gemini AI for recipe generation.
 * Sending prompts to Gemini AI for restaurant suggestion.
+
+<img width="855" alt="Screenshot 2025-04-29 at 12 27 31 AM" src="https://github.com/user-attachments/assets/764b8fc0-c6a2-4016-ad32-bef1ae14ff78" />
+
