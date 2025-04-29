@@ -5,7 +5,7 @@ We choose Firestore as the database for PicPlate due to its scalability, real-ti
 1. Setting Up Google Firestore 
 a. Create a Firebase Project:
 
-* Go to [Firebase Console]((https://console.firebase.google.com/))
+* Go to [Firebase Console](https://console.firebase.google.com/)
 * Create a New Project: Click on "Add Project" and follow the steps to create a new Firebase project.
 * Enable Firestore Database:
 >  * Go to the Firestore section from the Firebase Console and click on "Create Database".
