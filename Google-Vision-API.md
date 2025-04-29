@@ -63,6 +63,11 @@ Face Detection Result
 }
 ```
 
+Face Censoring Code: 
+
+<img width="651" alt="Screenshot 2025-04-28 at 10 40 27 PM" src="https://github.com/user-attachments/assets/99972a57-0cd7-4524-b959-8cc3b837ba5f" />
+
+
 Label Detection Result:
 
 ```
