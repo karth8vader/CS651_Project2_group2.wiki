@@ -38,7 +38,7 @@ c. Data Structure
 * Document ID: Auto-generated
 * Fields:
 > * email: ```string```
-> * picture: ```string```(Image URL)
+> * picture: ```string```(Image string: base64 encoding)
 
 ## Part 2:Here's how the data for PicPlate is stored:
 1.Users Document
