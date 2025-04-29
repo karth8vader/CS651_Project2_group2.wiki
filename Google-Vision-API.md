@@ -89,5 +89,6 @@ Color Detection Result:
 }
 ```
 This processed data is stored temporarily in React state and used immediately for:
+* Detecting faces for censoring 
 * Sending prompts to Gemini AI for recipe generation.
 * Sending prompts to Gemini AI for restaurant suggestion.
