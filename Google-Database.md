@@ -43,14 +43,13 @@ c. Data Structure
 ## Part 2:Here's how the data for PicPlate is stored:
 1.Users Document
 
-![Screenshot 2025-04-28 at 4 45 24 PM](https://github.com/user-attachments/assets/96c6ac80-ca3c-45f1-a578-a44051f1f64a)
-
+<img width="1316" alt="Screenshot 2025-04-28 at 10 57 06 PM" src="https://github.com/user-attachments/assets/7bc83d33-aece-49b0-96f7-404692e81f5f" />
 
 2.History Document (subcollection to particular user)
 
-![Screenshot 2025-04-28 at 4 46 52 PM](https://github.com/user-attachments/assets/68f17f68-a8d2-4e79-b380-2a91f46d70d8)
+<img width="1266" alt="Screenshot 2025-04-28 at 11 44 40 PM" src="https://github.com/user-attachments/assets/a2a989ec-c6f2-4995-b2a6-a6bdf67b92af" />
 
-![Screenshot 2025-04-28 at 4 51 09 PM](https://github.com/user-attachments/assets/ab02b871-4498-4611-84d9-83b9097ec5b7)
+<img width="1267" alt="Screenshot 2025-04-28 at 11 44 51 PM" src="https://github.com/user-attachments/assets/8077ec0e-2689-440e-af39-6c731006818c" />
 
 
 3.* Database before saving any new user login and picture history
@@ -61,6 +60,20 @@ c. Data Structure
 
 ![Screenshot 2025-04-28 at 4 56 08 PM](https://github.com/user-attachments/assets/83fc83cf-ad24-48d5-a05b-2cb2de783290)
 
-![Screenshot 2025-04-28 at 4 58 21 PM](https://github.com/user-attachments/assets/b8c531b1-8dd8-4962-a4b3-d49e98c3cb33)
+<img width="1263" alt="Screenshot 2025-04-28 at 11 45 04 PM" src="https://github.com/user-attachments/assets/3b8735e0-45c5-4703-8a12-4b06e88e0260" />
+
 
 Add Code Snippets of Database
+
+Save:
+
+<img width="823" alt="Screenshot 2025-04-29 at 12 31 50 AM" src="https://github.com/user-attachments/assets/95220bd8-9a12-451a-85f7-d37c98eb40ca" />
+
+Fetch:
+
+<img width="918" alt="Screenshot 2025-04-29 at 12 32 06 AM" src="https://github.com/user-attachments/assets/87351580-5940-4dc7-a6eb-b87085fc6932" />
+
+Delete:
+
+<img width="875" alt="Screenshot 2025-04-29 at 12 32 19 AM" src="https://github.com/user-attachments/assets/4f64a4ed-70f7-44fe-ac5f-4ffcd539fd55" />
+
