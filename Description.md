@@ -30,3 +30,32 @@ Users can sign in using their Google Photos account, select an image from their 
 * Provided the ability to view, expand, and delete saved search histories through a responsive UI.
 
 6. Frontend UX Enhancements
+* Developed beautiful animated backgrounds using GSAP.
+* Responsive layouts with Bootstrap styling and custom CSS.
+* Smooth modal transitions, floating images, and sectioned navigation.
+
+## Future Scope
+1. Food Delivery Integration : Connect with APIs like Uber Eats, DoorDash, or Grubhub to allow users to directly order recommended dishes.
+2. Expanded Google Photos Access : Allow users to select albums or search inside Google Photos based on filters like places, faces, or objects.
+3. Rating and Review System : Allow users to rate the suggested restaurants and improve the AI model's next recommendations.
+
+## Conclusion
+PicPlate demonstrates the power of integrating multiple Google Cloud APIs to create a unique, AI-driven, highly personalized web experience.
+The application blends artificial intelligence, image recognition, cloud database storage, and modern web design to offer users a fun and meaningful way to discover food and dining options based on their moods.
+
+This project lays a strong foundation for future enhancements that could extend the platform's capabilities, making PicPlate a real-world, scalable, and commercial product.
+
+### Major code file Changes and it's functions
+<html><head></head><body>
+File | Purpose
+-- | --
+app.js | Main Express app server. Sets up routes (/api/photos, /api/vision, /api/gemini, /api/history, /api/auth). 
+bin/www | Entry point to run the backend server. Handles listening on a port (3001) and error handling.
+firebase.js | Initializes Firebase Admin SDK using the service account. Connects to Google Firestore for storing user history.
+routes/auth.js | Handles Google OAuth login. Saves basic user profile info (name, email) into Firestore.
+routes/photos.js | Connects to the Google Photos API using user's access token. Fetches the user's first 20 photos.
+routes/vision.js | Sends selected photos to Google Vision API for label detection, emotion detection, and color detection. Returns analyzed image data to frontend.
+routes/gemini.js | Connects to Google Vertex AI (Gemini models). - /generate-recipe: Creates a mood-based recipe. - /generate-restaurants: Suggests restaurants based on dish and location.
+routes/history.js | Handles user history. Allows saving a search (photo + recipe + restaurant suggestions) into Firestore. Also allows fetching and deleting history entries.
+
+</body></html>
