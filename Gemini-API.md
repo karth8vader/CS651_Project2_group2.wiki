@@ -16,18 +16,18 @@ npm install @google-cloud/vertexai
 
 Screenshot
 
-* Generate Recipe
+* ### Generate Recipe
 Route: /api/gemini/generate-recipe
 
 Screenshot
 
-* Generate Restaurants
+* ### Generate Restaurants
 Route: /api/gemini/generate-restaurants
 
 Screenshot
 
 
-Example Recipe Text:
+### Example Recipe Text:
 
 ```
 Main Course: Spicy Thai Green Curry
@@ -40,7 +40,7 @@ Dessert: Coconut Sticky Rice with Mango - sweet tropical ending
 
 screenshot
 
-Example Restaurant Suggestions:
+### Example Restaurant Suggestions:
 
 ```
 **Thai House Express**  
@@ -54,6 +54,6 @@ Highly rated for traditional spicy curries. [Visit Site](https://lersros.com)
 
 ```
 
-Special Feature
+### Special Feature
 
 Temperature control: Recipe generation uses temperature: 1.0 for more creative, diverse results; restaurant generation uses temperature: 0.2 for more focused results.
