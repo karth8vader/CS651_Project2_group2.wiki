@@ -16,3 +16,27 @@ To connect Google Photos API with the PicPlate application, the following steps 
 > * Choose External (for public apps).
 > * Fill out the required App Info (app name, support email, logo optional).
 > * Add Scopes:
+>    - https://www.googleapis.com/auth/photoslibrary.readonly
+>    - https://www.googleapis.com/auth/userinfo.email
+>    - https://www.googleapis.com/auth/userinfo.profile
+> * Add Test Users (your own Google account email).
+
+4.Create OAuth Credentials
+> * Go to APIs & Services > Credentials.
+> * Click Create Credentials > OAuth Client ID.
+> * Application Type: Web Application
+> * Set Authorized JavaScript Origins:
+>     - Your production frontend URL
+> * Set Authorized Redirect URIs
+You will get:
+> * Client ID
+> * Client Secret
+Save these safely.
+
+## How App Connects to Google Photos
+In PicPlate, connection is implemented using:
+```bash
+npm install @react-oauth/google
+```
+
+add code snippets
