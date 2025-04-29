@@ -92,7 +92,6 @@ Okay, let's create a fun and playful main course inspired by that adorable, butt
 
 **Dessert Suggestion:** Mini cannoli! A sweet treat that feels as playful as the rest of the meal.
 
-screenshot
 
 ### Example Restaurant Suggestions:
 
