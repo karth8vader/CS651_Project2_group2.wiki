@@ -1,4 +1,5 @@
-# Group Members
+# Proposal for Project 2 (CS651 - WebSystems)
+## # Group Members
 * Aditi Bhate
 * Karthikeyan Vijayaraj
 * Arnav Saraf
