@@ -35,6 +35,7 @@ Save these safely.
 
 ## How App Connects to Google Photos
 In PicPlate, connection is implemented using:
+* @react-oauth/google library for React frontend.
 ```bash
 npm install @react-oauth/google
 ```
