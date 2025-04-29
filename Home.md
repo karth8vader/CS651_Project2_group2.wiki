@@ -42,5 +42,5 @@ User Features:
 8) Store the image analysis results, Gemini recommendations, and user location in Firestore.
 9) Display recommendations in an interactive dashboard, including past search history.
 
-![Flowchart](https://github.com/karth8vader/CS651_Project2_group2/blob/main/proposal/Flowchart.png)
+![Blank diagram](https://github.com/user-attachments/assets/b308f584-f532-42fe-859f-20edbf1f66c7)
 
