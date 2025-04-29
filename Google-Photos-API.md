@@ -43,7 +43,9 @@ npm install @react-oauth/google
 add code screenshot
 
 Inside frontend/src/pages/Login.js, Google Login is initialized:
-```const handleGooglePhotosLogin = useGoogleLogin({
+
+```
+const handleGooglePhotosLogin = useGoogleLogin({
   flow: 'implicit',
   scope: 'https://www.googleapis.com/auth/photoslibrary.readonly https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid',
   onSuccess: async (tokenResponse) => {
@@ -59,23 +61,33 @@ Inside frontend/src/pages/Login.js, Google Login is initialized:
   onError: () => {
       console.error('Google Login Failed');
   }
-});```
+});
+```
 
 How Photos Are Fetched
 In frontend/src/pages/Profile.js, after login:
-```const response = await axios.post(`${URL}/api/photos`, { accessToken: token });
-const items = response.data.photos || [];```
+
+```
+const response = await axios.post(`${URL}/api/photos`, { accessToken: token });
+const items = response.data.photos || [];
+```
+
 And server-side in routes/photos.js:
-```router.post('/', async (req, res) => {
+
+```
+router.post('/', async (req, res) => {
   const { accessToken } = req.body;
   const response = await axios.get('https://photoslibrary.googleapis.com/v1/mediaItems?pageSize=20', {
     headers: { Authorization: `Bearer ${accessToken}` }
   });
   res.json({ photos: response.data.mediaItems || [] });
-});```
+});
+```
 
 Example of API Response (Google Photos)
-```{
+
+```
+{
   "mediaItems": [
     {
       "id": "AABbccddeeff112233",
@@ -85,4 +97,5 @@ Example of API Response (Google Photos)
     },
     ...
   ]
-}```
+}
+```
