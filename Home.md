@@ -26,7 +26,7 @@ User Features:
 * **Frontend**: React.js (SPA) - Ensures a seamless, interactive user experience. 
 * **Backend**: Node.js with Express - Handles API requests and processes data. 
 * **Database**: Google Firestore - Stores user search logs, including image analysis results, Gemini recommendations, and user preferences.
-* **Deployment**: Google Cloud Run or GAE (Google App Engine) - Scalable cloud hosting. 
+* **Deployment**: GAE (Google App Engine) - Scalable cloud hosting. 
 * **APIs Used**:
   * **Google Vision API**: Identifies faces, emotions, and colors from uploaded images.
   * **Google Gemini API**: rovides mood-based recipe suggestions and restaurant recommendations.
